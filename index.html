@@ -3,45 +3,128 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>serenitycouragewisdom.ca — Coming Soon</title>
-  <meta name="description" content="serenitycouragewisdom.ca is coming soon." />
+  <title>serenitycouragewisdom.ca — Serenity Courage Wisdom</title>
+  <meta name="description" content="Serenity Courage Wisdom (SCW) is a peer-led online community for people touched by cancer." />
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; }
     body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
       background: #0f1420;
       color: #e8ecf4;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      text-align: center;
-      padding: 2rem;
+      line-height: 1.6;
     }
-    .card img {
-      max-width: 240px;
-      width: 60vw;
-      height: auto;
-      margin-bottom: 2rem;
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 1.5rem;
+      background: #161d2e;
+      border-bottom: 1px solid #232c44;
     }
-    h1 {
-      font-size: clamp(1.6rem, 4vw, 2.6rem);
+    header .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #e8ecf4;
       font-weight: 600;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.75rem;
+      letter-spacing: 0.03em;
     }
-    p {
+    header .brand img {
+      height: 40px;
+      width: auto;
+      display: block;
+    }
+    header nav {
+      display: flex;
+      gap: 1.5rem;
+    }
+    header nav a {
       color: #9aa4b8;
-      font-size: clamp(0.95rem, 2vw, 1.1rem);
+      text-decoration: none;
+      font-size: 0.95rem;
       letter-spacing: 0.02em;
     }
+    header nav a:hover { color: #e8ecf4; }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 1.5rem;
+    }
+    .standout {
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+      font-style: italic;
+      color: #8fb8ff;
+      border-left: 4px solid #8fb8ff;
+      padding-left: 1rem;
+      margin: 0 0 2rem;
+    }
+    p { margin-bottom: 1.25rem; color: #c6cede; }
+    h2 {
+      font-size: 1.4rem;
+      margin: 2.5rem 0 1rem;
+      letter-spacing: 0.02em;
+    }
+    ol.steps {
+      margin: 0 0 1.5rem 1.4rem;
+    }
+    ol.steps li {
+      margin-bottom: 0.9rem;
+      color: #c6cede;
+      padding-left: 0.3rem;
+    }
+    .chant {
+      margin-top: 2.5rem;
+      padding: 1.5rem;
+      background: #161d2e;
+      border: 1px solid #232c44;
+      border-radius: 10px;
+      font-style: italic;
+      color: #e8ecf4;
+    }
+    .chant p { margin-bottom: 0.75rem; color: #c6cede; }
+    .chant p:last-child { margin-bottom: 0; color: #e8ecf4; }
   </style>
 </head>
 <body>
-  <main class="card">
-    <img src="logo.png" alt="Serenity Courage Wisdom logo" />
-    <h1>Coming Soon</h1>
-    <p>serenitycouragewisdom.ca</p>
+  <header>
+    <a class="brand" href="/">
+      <img src="logo.png" alt="Serenity Courage Wisdom logo" />
+      <span>Serenity Courage Wisdom</span>
+    </a>
+    <nav>
+      <a href="#">Placeholder 1</a>
+      <a href="#">Placeholder 2</a>
+      <a href="#">Placeholder 3</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Please don't face cancer discovery alone.</h1>
+    <p class="standout">"We know the ground just moved"</p>
+    <p>Serenity Courage Wisdom (SCW) is a peer-led online community for people recently diagnosed with cancer, survivors, caregivers, family, friends, and anyone whose life has been touched by cancer. Basically, everyone. :(</p>
+    <p>SCW tries to believe in an individual higher power we call HOMEI, to hand over this incredibly stressful time in hopes of achieving some serenity, courage, wisdom.</p>
+    <h2>Six steps:</h2>
+    <ol class="steps">
+      <li>We admitted we are powerless over cancer and its diagnosis.</li>
+      <li>Try to open up to our individual higher power, "Homie", who will encourage serenity.</li>
+      <li>We have hope, patience, courage that cancer can be beaten.</li>
+      <li>Allow us the wisdom to replace fear with faith.</li>
+      <li>Continue to share our serenity, courage, and wisdom.</li>
+      <li>Cancer is not impossible. I'M POSSIBLE.</li>
+    </ol>
+    <div class="chant">
+      <p>Serenity component. Fifty minutes ends with one thing you're grateful for.</p>
+      <p>Kirsty: daily hat and motivational quote.</p>
+      <p>Closing chant, homie.</p>
+      <p>Please grant me serenity for today, courage to move forward, and wisdom to accept I have cancer.</p>
+    </div>
   </main>
 </body>
 </html>
